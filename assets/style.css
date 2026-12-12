@@ -1,0 +1,517 @@
+
+/* ==================================================
+   WEBGUARD - MIDNIGHT PROFESSIONAL THEME
+   Enterprise Cybersecurity Dashboard
+================================================== */
+
+
+/* ==================================================
+   1. MAIN APPLICATION
+================================================== */
+
+.stApp {
+    background-color: #101827;
+    color: #CBD5E1;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.block-container {
+    padding-top: 2.2rem;
+    padding-bottom: 3rem;
+    max-width: 1450px;
+}
+
+/* Main headings */
+
+h1 {
+    color: #60A5FA !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.7px;
+}
+
+h2, h3 {
+    color: #E2E8F0 !important;
+    font-weight: 650 !important;
+}
+
+p, label {
+    color: #CBD5E1;
+}
+
+
+/* ==================================================
+   2. SIDEBAR
+================================================== */
+
+section[data-testid="stSidebar"] {
+    background-color: #0B1220;
+    border-right: 1px solid #26364B;
+}
+
+section[data-testid="stSidebar"] > div {
+    padding: 1rem 0.9rem;
+}
+
+/* Brand */
+
+.wg-brand {
+    padding: 12px 8px 20px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #26364B;
+}
+
+.wg-brand-name {
+    color: #F1F5F9;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+}
+
+.wg-brand-subtitle {
+    color: #7C93AE;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    margin-top: 5px;
+}
+
+/* Sidebar section headings */
+
+.wg-section-title {
+    color: #8BA5C4;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1.5px;
+    margin: 15px 0 10px 5px;
+}
+
+/* Navigation */
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] > div {
+    gap: 5px;
+}
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label {
+    padding: 9px 11px;
+    margin: 0;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    background: transparent;
+    transition: all 0.2s ease;
+}
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label input {
+    display: none;
+}
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label p {
+    color: #B8C6D8 !important;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Navigation hover */
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label:hover {
+    background: #182538;
+}
+
+/* Active navigation */
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label:has(input:checked) {
+    background: #1B2C43;
+    border: 1px solid #385675;
+    border-left: 3px solid #60A5FA;
+}
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label:has(input:checked) p {
+    color: #93C5FD !important;
+    font-weight: 700;
+}
+
+/* Sidebar divider */
+
+section[data-testid="stSidebar"] hr {
+    border-color: #26364B;
+    margin: 18px 0;
+}
+
+/* Information card */
+
+.wg-info {
+    padding: 13px;
+    background: #152236;
+    border: 1px solid #2A3D56;
+    border-radius: 9px;
+}
+
+.wg-info-heading {
+    color: #E2E8F0;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.wg-info-description {
+    color: #9AADC3;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* Application status */
+
+.wg-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 13px;
+    padding: 11px;
+    background: #152236;
+    border: 1px solid #2A3D56;
+    border-radius: 8px;
+    color: #CBD5E1;
+    font-size: 11px;
+}
+
+.wg-status-dot {
+    width: 7px;
+    height: 7px;
+    background: #34D399;
+    border-radius: 50%;
+    box-shadow: 0 0 7px rgba(52, 211, 153, 0.5);
+}
+
+/* Footer */
+
+.wg-footer {
+    margin-top: 24px;
+    padding: 15px 5px 5px;
+    border-top: 1px solid #26364B;
+    color: #71839A;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.wg-footer-name {
+    color: #93C5FD;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+
+/* ==================================================
+   3. BUTTONS
+================================================== */
+
+.stButton > button {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border-radius: 8px;
+    border: 1px solid #3B82F6;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #1D4ED8;
+    border-color: #60A5FA;
+    color: #FFFFFF;
+    box-shadow: 0 3px 12px rgba(37, 99, 235, 0.2);
+}
+
+
+/* ==================================================
+   4. INPUT FIELDS
+================================================== */
+
+.stTextInput input,
+.stDateInput input,
+.stNumberInput input {
+    background-color: #182538;
+    color: #F1F5F9;
+    border: 1px solid #394B63;
+    border-radius: 8px;
+}
+
+.stTextInput input:focus,
+.stDateInput input:focus,
+.stNumberInput input:focus {
+    border-color: #60A5FA;
+    box-shadow: 0 0 0 1px #60A5FA;
+}
+
+/* Select boxes */
+
+.stSelectbox div[data-baseweb="select"] > div {
+    background-color: #182538;
+    border-color: #394B63;
+    color: #E2E8F0;
+}
+
+
+/* ==================================================
+   5. METRIC CARDS
+================================================== */
+
+div[data-testid="stMetric"] {
+    background-color: #182538;
+    border: 1px solid #33465F;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #A6B6CA;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #93C5FD;
+    font-weight: 750;
+}
+
+
+/* ==================================================
+   6. DOWNLOAD BUTTONS
+================================================== */
+
+.stDownloadButton button {
+    background-color: #166B59;
+    color: #FFFFFF;
+    border-radius: 8px;
+    border: 1px solid #238B72;
+    font-weight: 600;
+}
+
+.stDownloadButton button:hover {
+    background-color: #13745D;
+    color: #FFFFFF;
+}
+
+
+/* ==================================================
+   7. DATAFRAMES AND TABLES
+================================================== */
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid #33465F;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+
+/* ==================================================
+   8. EXPANDERS
+================================================== */
+
+.streamlit-expanderHeader {
+    background-color: #182538;
+    border-radius: 8px;
+    color: #E2E8F0;
+}
+
+div[data-testid="stExpander"] {
+    border-color: #33465F;
+    border-radius: 8px;
+}
+
+
+/* ==================================================
+   9. ALERTS AND MESSAGES
+================================================== */
+
+div[data-testid="stAlert"] {
+    border-radius: 9px;
+}
+
+
+/* ==================================================
+   10. DIVIDERS AND PROGRESS
+================================================== */
+
+hr {
+    border-color: #293B52;
+}
+
+div[data-testid="stProgressBar"] > div {
+    background-color: #60A5FA;
+}
+
+
+/* ==================================================
+   11. PLOTLY CHART CONTAINERS
+================================================== */
+
+div[data-testid="stPlotlyChart"] {
+    background-color: #152236;
+    border: 1px solid #293D56;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+
+/* ==================================================
+   12. GENERAL POLISH
+================================================== */
+
+::selection {
+    background-color: #2563EB;
+    color: #FFFFFF;
+}
+
+
+/* ==========================================
+   WEBGUARD - GRAPHITE & EMERALD THEME
+   Final colour override
+========================================== */
+
+/* Main background */
+.stApp {
+    background: #111315 !important;
+    color: #E5E7EB !important;
+}
+
+/* Main headings */
+h1 {
+    color: #2DD4BF !important;
+}
+
+h2, h3 {
+    color: #E5E7EB !important;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #191F23 !important;
+    border-right: 1px solid #303B40 !important;
+}
+
+/* Sidebar branding */
+.wg-brand-name {
+    color: #F3F4F6 !important;
+}
+
+.wg-brand-name span,
+.wg-brand-footer,
+.wg-footer-name {
+    color: #2DD4BF !important;
+}
+
+.wg-brand-subtitle,
+.wg-section-title {
+    color: #80A9A3 !important;
+}
+
+/* Navigation */
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label p {
+    color: #C5CFD1 !important;
+}
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label:hover {
+    background: #263438 !important;
+}
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label:has(input:checked) {
+    background: #203B39 !important;
+    border: 1px solid #286B62 !important;
+    border-left: 3px solid #2DD4BF !important;
+}
+
+section[data-testid="stSidebar"]
+div[data-testid="stRadio"] label:has(input:checked) p {
+    color: #5EEAD4 !important;
+}
+
+/* Sidebar cards */
+.wg-info,
+.wg-status {
+    background: #222B30 !important;
+    border-color: #37474C !important;
+}
+
+.wg-info-heading {
+    color: #F3F4F6 !important;
+}
+
+.wg-info-description {
+    color: #A8B5B8 !important;
+}
+
+/* Main buttons */
+.stButton > button {
+    background: #0F766E !important;
+    border: 1px solid #2DD4BF !important;
+    color: white !important;
+}
+
+.stButton > button:hover {
+    background: #115E59 !important;
+    box-shadow: 0 3px 12px rgba(45, 212, 191, 0.15);
+}
+
+/* Input fields */
+.stTextInput input,
+.stDateInput input,
+.stNumberInput input {
+    background: #20272B !important;
+    color: #F3F4F6 !important;
+    border: 1px solid #46545A !important;
+}
+
+.stTextInput input:focus {
+    border-color: #2DD4BF !important;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: #20272B !important;
+    border: 1px solid #37474C !important;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #A8B5B8 !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #5EEAD4 !important;
+}
+
+/* Download buttons */
+.stDownloadButton button {
+    background: #16634F !important;
+    border: 1px solid #34D399 !important;
+    color: white !important;
+}
+
+/* Expanders and charts */
+div[data-testid="stExpander"],
+.streamlit-expanderHeader {
+    background: #20272B !important;
+    border-color: #37474C !important;
+}
+
+div[data-testid="stPlotlyChart"] {
+    background: #191F23 !important;
+    border-color: #37474C !important;
+}
+
+/* Dividers */
+hr {
+    border-color: #303B40 !important;
+}
+
+/* Progress bar */
+div[data-testid="stProgressBar"] > div {
+    background: #2DD4BF !important;
+}

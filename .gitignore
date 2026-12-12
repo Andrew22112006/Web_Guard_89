@@ -1,0 +1,16 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Local database
+database/webguard.db
+
+# Generated reports
+reports/*.pdf
+
+# IDE files
+.vscode/
